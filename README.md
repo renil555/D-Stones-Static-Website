@@ -6,17 +6,18 @@ A responsive website for **D Stones**, a natural stone company offering paving, 
 
 ## Features
 
-- Home page with hero section and company introduction
-- Product listing with individual product detail pages
-- Filterable photo gallery of stone finishes and projects
+- Luxury "Elegance Carved in Stone" design: deep charcoal, muted gold and warm ivory, with Cormorant Garamond headlines and Jost body text
+- Home page with full-screen hero, collections, signature projects, stone library, process and showroom enquiry form
+- Collections page and a detail page for each of the 14 products (`productdesc.html?category=<key>`) with lightbox galleries
+- Filterable project gallery
 - Shared navbar and footer loaded with JavaScript
 - Fully responsive layout for mobile, tablet and desktop
 
 ## Tech stack
 
-- HTML5, CSS3 and JavaScript
-- Bootstrap 5 and Bootstrap Icons
-- AOS (scroll animations), Swiper (sliders), GLightbox (image lightbox), Isotope (filterable galleries)
+- HTML5, CSS3 (custom design system in `assets/main.css`) and vanilla JavaScript
+- Bootstrap Icons, AOS (scroll animations), GLightbox (image lightbox)
+- Google Fonts: Cormorant Garamond and Jost
 - Hosting: GitHub Pages with a custom domain
 
 ## Running locally
